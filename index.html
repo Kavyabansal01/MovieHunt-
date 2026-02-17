@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MovieHunt</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="container">
+    <h1>MovieHunt</h1>
+    <input type="text" id="searchQuery" placeholder="Search for a movie..." />
+    <button id="searchBtn">Search</button>
+    <div id="movieResults" class="movie-results"></div>
+  </div>
+  
+  <!-- Video Modal (Hidden by default) -->
+  <div id="videoModal" class="modal">
+    <div class="modal-content">
+      <span class="close">&times;</span>
+      <video id="moviePlayer" controls>
+        <source id="movieSource" type="video/mp4">
+        Your browser does not support the video tag.
+      </video>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
+
